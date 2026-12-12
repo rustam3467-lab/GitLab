@@ -11,5 +11,6 @@ test:
 build:
   stage: build
   image: docker:latest
+  needs: []
   script:
     - docker build .
