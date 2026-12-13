@@ -7,7 +7,7 @@
 3. Зарегистрирован и запущен `gitlab-runner` в режиме `docker` (с пробросом `/var/run/docker.sock` и добавлением хоста `gitlab.localdomain` в `extra_hosts`).
 
 ### Скриншот настроек раннера в проекте
-![Настройки GitLab Runner](img/GitLab.png)
+![Настройки GitLab Runner](img/GitLab .png)
 
 ---
 
